@@ -1,23 +1,23 @@
 {
   "version": "v1.0.0",
-  "build_number": 10362,
-  "released_at": "2026-11-30T08:11:29Z",
+  "build_number": 10363,
+  "released_at": "2026-11-30T16:55:26Z",
   "min_panel_version": "v1.0.0",
   "changelog": "https://github.com/SagorWeb/wphp/releases/tag/v1.0.0",
   "mandatory": false,
   "download": {
     "linux_amd64": {
       "url": "https://raw.githubusercontent.com/SagorWeb/wphp/main/build/wphpanel-linux-amd64.tar.gz",
-      "sha256": "04c569ea0c8acfd88014d90352fa74ee1f81af81c55319dee728a52f9de3dd18"
+      "sha256": "9ab708404b1152f8fb58f57bbf9b0fe0008fbbbee837a5ef50a0a0d1c7a602c0"
     },
     "installer_linux_amd64": {
       "url": "https://raw.githubusercontent.com/SagorWeb/wphp/main/build/wphpanel-installer-linux-amd64.tar.gz",
-      "sha256": "8ab65be7ea4840f818dbc6a4ceb4c3471606d56b4e7c0c9840d24c033294bf9e"
+      "sha256": "3817aa5ec1af47ff2fa374c4eca059ba43496f01f8afcd4cee8f595152642aec"
     }
   },
   "sha256": {
-    "wphpanel-linux-amd64.tar.gz": "04c569ea0c8acfd88014d90352fa74ee1f81af81c55319dee728a52f9de3dd18",
-    "wphpanel-installer-linux-amd64.tar.gz": "8ab65be7ea4840f818dbc6a4ceb4c3471606d56b4e7c0c9840d24c033294bf9e"
+    "wphpanel-linux-amd64.tar.gz": "9ab708404b1152f8fb58f57bbf9b0fe0008fbbbee837a5ef50a0a0d1c7a602c0",
+    "wphpanel-installer-linux-amd64.tar.gz": "3817aa5ec1af47ff2fa374c4eca059ba43496f01f8afcd4cee8f595152642aec"
   },
-  "signature": "864f5552b9af85a325d78d371e11a4725ab8fbcca21b796ab9ecfc1b84daecff65112718b85cbe0b8a19167a4264bd3e337c3971ee7272f5f7339e015976d503"
+  "signature": "2259fd99430b9d67b17fd77b6685bad3dda7750304e5017a7a5189df98d1f369c383503092f228875e942bf0985981c627419aeec6a9fa7c4ea70ca12215c103"
 }
