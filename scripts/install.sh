@@ -190,9 +190,13 @@ echo "Server checks passed. Isolated containers can run on this host."
 echo ""
 
 export DEBIAN_FRONTEND=noninteractive
-echo ">>> Installing prerequisite packages..."
-apt-get update -qq >/dev/null 2>&1 || true
-apt-get install -y -qq curl tar ca-certificates ufw openssl python3 >/dev/null 2>&1 || true
+if ! command -v curl >/dev/null 2>&1 || ! command -v tar >/dev/null 2>&1 || \
+   ! command -v ufw >/dev/null 2>&1 || ! command -v openssl >/dev/null 2>&1 || \
+   ! command -v python3 >/dev/null 2>&1 || [ ! -f /etc/ssl/certs/ca-certificates.crt ]; then
+  echo ">>> Installing prerequisite packages..."
+  apt-get -o DPkg::Lock::Timeout=180 update -qq >/dev/null 2>&1 || true
+  apt-get -o DPkg::Lock::Timeout=180 install -y -qq curl tar ca-certificates ufw openssl python3 >/dev/null 2>&1 || true
+fi
 
 ufw allow 22/tcp >/dev/null 2>&1 || true
 ufw allow 80/tcp >/dev/null 2>&1 || true
