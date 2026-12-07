@@ -4,3 +4,10 @@
 .DS_Store
 *.DS_Store
 
+# Never commit secrets, env files, or private keys to the release repo.
+.env
+.env.*
+*.key
+*.pem
+
+
